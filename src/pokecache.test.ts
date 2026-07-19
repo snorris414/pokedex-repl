@@ -1,4 +1,4 @@
-import { Cache } from './pokecache.ts';
+import { Cache } from './pokecache.js';
 import { test, expect, describe } from "vitest";
 
 test.concurrent.each([
