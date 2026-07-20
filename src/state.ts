@@ -15,6 +15,7 @@ export type State = {
   nextLocationsURL: string | null;
   prevLocationsURL: string | null;
   pokedex: Record<string, Pokemon>;
+  pokemoncache: Record<string, Pokemon>;
 }
 
 export function initState(): State {
@@ -29,6 +30,7 @@ export function initState(): State {
     nextLocationsURL: null,
     prevLocationsURL: null,
     pokedex: {},
+    pokemoncache: {},
   };
 
   return state;

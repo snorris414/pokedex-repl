@@ -3,6 +3,7 @@ import { commandHelp } from './command_help.js';
 import { commandMap, commandMapB } from './command_map.js';
 import { commandExplore } from './command_explore.js';
 import { commandCatch } from './command_catch.js';
+import { commandInpect } from './command_inspect.js';
 import { CLICommand } from './state.js';
 
 export function getCommands(): Record<string, CLICommand> {
@@ -36,6 +37,11 @@ export function getCommands(): Record<string, CLICommand> {
       name: "catch",
       description: "Attempt to catch a pokemon. Adds pokemon to your pokedex on success",
       callback: commandCatch,
+    },
+    inspect: {
+      name: "inspect",
+      description: "Inspect a pokemon in your pokedex that you've already caught",
+      callback: commandInpect,
     }
   };
 }
